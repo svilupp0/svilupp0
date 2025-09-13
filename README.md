@@ -1,16 +1,40 @@
-## Hi there 👋
+# Ciao, sono Francesca 👋
 
-<!--
-**svilupp0/svilupp0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔹 **Sperimentatrice di soluzioni AI e applicazioni web**  
+🔹 Creo prototipi, automazioni e strumenti pratici con HTML, CSS, JS, Python e modelli AI  
+🔹 Attualmente sperimento integrazioni LLM e applicazioni reali
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Progetti principali
+
+- **Portfolio personale "Scarpellini Federica Ricercatrice"**  
+  Portfolio realizzato interamente in HTML, CSS e Bootstrap, seguendo un corso Fullstack.
+
+- **Gioco Quiz di Microbiologia**  
+  Quiz creato per aiutare il mio compagno a studiare, basato sulle sue dispense universitarie. Sviluppato con JavaScript, Qodo, Blackbox e ChatGPT.
+
+- **Diario Empatico Interattivo**  
+  Diario digitale che consente di scrivere i propri pensieri e ricevere risposte di supporto, senza fornire consigli indesiderati.
+
+- **Sito Property Manager**  
+  Sito web per gestire proprietà stagionali, con dashboard collegata ad Airbnb tramite API privata, che consente una gestione autonoma completa.
+
+- **Web App WomenInTennis**  
+  Applicazione per connettere donne che giocano a tennis nel Salento. Permette di trovare match in base a comune, livello e disponibilità, con calendario integrato.
+
+---
+
+## Competenze
+
+- HTML, CSS, Bootstrap, JavaScript  
+- Python e automazione dei workflow  
+- LLM e AI generativa  
+- Integrazione di API e sviluppo web applicativo  
+
+---
+
+## Contatti
+
+- Email: francescascarpellini327@gmail.com 
+- LinkedIn: [francesca-scarpellini](https://www.linkedin.com/in/francesca-scarpellini-70779b99/)
