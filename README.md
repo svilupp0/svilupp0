@@ -1,5 +1,5 @@
-Ciao, sono Francesca Scarpellini 👋
-AI-Assisted Developer & Operations Specialist
+# Ciao, sono Francesca Scarpellini 👋
+**AI-Assisted Developer & Operations Specialist**
 
 > "Sono cresciuta smontando, rompendo e cercando soluzioni a problemi che altri non sapevano di avere."
 
